@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AANANDI Bouque &amp; Flowers – Indore</title>
+<meta name="claude:search" content="Online flower shop website called AANANDI Bouque & Flowers in Badi Gwaltoli, Indore. Browse roses, sunflowers, tulips, lilies, orchids and mixed bouquets, filter by occasion, search, add to cart and place a delivery order. Includes reviews, about, contact form and footer. Pink and green floral look with animated petals.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../javacss/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="fl" viewBox="0 0 100 100"><g fill="currentColor"><ellipse cx="50" cy="22" rx="12" ry="22"/><ellipse cx="50" cy="22" rx="12" ry="22" transform="rotate(45 50 50)"/><ellipse cx="50" cy="22" rx="12" ry="22" transform="rotate(90 50 50)"/><ellipse cx="50" cy="22" rx="12" ry="22" transform="rotate(135 50 50)"/><ellipse cx="50" cy="22" rx="12" ry="22" transform="rotate(180 50 50)"/><ellipse cx="50" cy="22" rx="12" ry="22" transform="rotate(225 50 50)"/><ellipse cx="50" cy="22" rx="12" ry="22" transform="rotate(270 50 50)"/><ellipse cx="50" cy="22" rx="12" ry="22" transform="rotate(315 50 50)"/></g><circle cx="50" cy="50" r="11" fill="#f0ad2c"/></symbol></svg>
+
+<div class="promo">Sign up and get 20% OFF your first order · Use code aanandi#147</div>
+<div class="bar"><div class="nav">
+  <a class="logo" href="#home">AANANDI Bouque &amp; Flowers</a>
+  <button class="burger" id="burger" aria-label="Menu">☰</button>
+  <div class="links" id="links">
+    <a href="#home">Home</a><a href="#flowers">Flowers</a><a href="#bouquets">Bouquets</a><a href="#order">Order</a><a href="#about">About</a><a href="#contact">Contact</a>
+    <button class="cartb" id="cartb">Cart (<span id="count">0</span>)</button>
+  </div>
+</div></div>
+
+<main>
+<div class="hero" id="home">
+  <div class="blob"></div><div class="blob b2"></div>
+  <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C240 90 480 0 720 40 C960 80 1200 10 1440 40 V80 H0Z" fill="var(--bg2)"/></svg><div id="petals"></div>
+  <div class="wrap herogrid"><div>
+    <small>🌸 Bouque &amp; Flowers · Indore</small>
+    <h1>Welcome to AANANDI</h1>
+    <p>Hand-tied bouquets for every birthday, wedding and “just because”. Picked fresh and delivered with care.</p>
+    <a class="btn" href="#flowers">Shop Now</a></div><div class="hi"><img class="a" id="hia" alt="Pink rose bouquet"><img class="b" id="hib" alt="Red roses bouquet"></div>
+  </div>
+</div>
+
+<div class="feat"><div class="wrap fgrid"><div><b>🌸 Fresh Blooms</b>Handpicked daily</div><div><b>🚚 Home Delivery</b>₹60, free above ₹2,999</div><div><b>✅ Trusted Florists</b>Handcrafted bouquets</div><div><b>🎉 All Occasions</b>Birthdays to weddings</div><div><b>🌿 Eco Packaging</b>Packed with care</div></div></div>
+<div class="stats"><div class="wrap sgrid"><div><b><i data-n="3000" style="font-style:normal">3,000</i>+</b><span>Packages sold</span></div><div><b><i data-n="5000" style="font-style:normal">5,000</i>+</b><span>Bouquets sold</span></div><div><b><i data-n="700" style="font-style:normal">700</i>+</b><span>Happy clients</span></div><div><b><i data-n="15" style="font-style:normal">15</i>+</b><span>Years of experience</span></div></div></div>
+<section id="flowers"><div class="wrap">
+  <h2 class="rv">Our Flowers</h2>
+  
+  <div class="tools rv"><input id="search" type="search" placeholder="Search flowers, e.g. rose" aria-label="Search flowers"><select id="sort" aria-label="Sort"><option value="">Sort: Featured</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option></select><label class="pr">Up to <b id="pv">₹800</b><input id="price" type="range" min="30" max="800" step="10" value="800" aria-label="Maximum price"></label></div>
+  <div class="chips rv" id="chips" style="margin-bottom:24px"></div>
+  <div class="grid" id="grid"></div>
+  <p class="none" id="none" hidden>No flowers match your search.</p></div></section>
+<section class="alt" id="bouquets"><div class="wrap"><h2 class="rv">Our Bouquets</h2><p class="sub rv">Hand-tied arrangements, ready to gift.</p><div class="grid" id="grid2"></div><p class="none" id="none2" hidden>No bouquets match your search.</p>
+</div></section>
+
+
+
+<section id="order"><div class="wrap">
+  <h2 class="rv">Your cart and order</h2>
+  <p class="sub rv">Review your flowers, then add delivery details.</p>
+  <div class="two rv">
+    <div class="panel"><h3>Selected flowers</h3><div id="items"><p class="empty">Your cart is empty. Add flowers above.</p></div><div class="cpn"><input id="cp" placeholder="Coupon code" aria-label="Coupon code"><button class="add" id="capply" type="button">Apply</button></div><div class="cmsg" id="cmsg" role="status"></div><label for="ship">Delivery option</label><select id="ship"><option value="std">Standard delivery (₹60, free above ₹2,999)</option></select><div class="sum"><span>Subtotal</span><span id="sub">₹0</span></div><div class="sum"><span>Delivery</span><span id="dl">₹0</span></div><div class="sum"><span>Discount</span><span id="ds">−₹0</span></div><div class="total"><span>Total amount</span><span id="total">₹0</span></div><button class="chip" id="clr" type="button" style="margin-top:12px">Clear cart</button></div>
+    <div class="panel"><h3>Delivery details</h3>
+      <label for="cn">Customer name</label><input id="cn" autocomplete="name">
+      <label for="cm">Mobile number</label><input id="cm" type="tel" inputmode="tel" autocomplete="tel">
+      <label for="ca">Delivery address</label><textarea id="ca" rows="3" autocomplete="street-address"></textarea>
+      <div class="err" id="oerr" role="alert"></div>
+      <button class="btn" id="place" type="button" style="width:100%">Place order</button>
+      <div class="ok" id="ook" role="status"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="alt" id="about"><div class="wrap">
+  <h2 class="rv">About us</h2>
+  <div class="two rv" style="margin-top:20px">
+    <div><h3 style="font-size:26px;margin-bottom:8px">Our shop</h3><p>AANANDI Bouque &amp; Flowers is a neighbourhood flower shop in Badi Gwaltoli, Indore, where every bouquet is arranged by hand, one order at a time.</p>
+    <h3 style="font-size:26px;margin:18px 0 8px">Our story</h3><p>We started with one bucket of roses and a bicycle. Today we serve hundreds of families, but we still tie every bunch ourselves.</p></div>
+    <div><h3 style="font-size:26px;margin-bottom:8px">Quality and freshness</h3><p>Flowers arrive from local growers each morning. Any stem that looks tired never leaves the shop, and we replace any bunch that wilts within 7 days.</p></div>
+  </div>
+  <div class="why rv"><div><b>Always fresh</b>Cut the same morning</div><div><b>Home delivery</b>Free above ₹2,999</div><div><b>Fair prices</b>No hidden charges</div><div><b>Made with care</b>Free gift note</div></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="rv">Customer reviews</h2><p class="sub rv">What our customers say.</p>
+  <div class="rev rv">
+    <blockquote><div class="stars">★★★★★</div><p>The roses arrived fresh and my wife loved them. Delivery was right on time.</p><cite>Rahul S.</cite></blockquote>
+    <blockquote><div class="stars">★★★★★</div><p>Beautiful mixed bouquet for my mother’s birthday. Looked even better than the photo.</p><cite>Priya M.</cite></blockquote>
+    <blockquote><div class="stars">★★★★☆</div><p>Great wedding flowers and very helpful team. Will order again for Diwali.</p><cite>Ankit D.</cite></blockquote>
+  </div>
+</div></section>
+
+<section class="alt" id="contact"><div class="wrap">
+  <h2 class="rv">Contact us</h2><p class="sub rv">Questions, bulk orders or wedding quotes? Send us a message.</p>
+  <div class="panel rv" style="max-width:560px">
+    <label for="xn">Customer name</label><input id="xn">
+    <label for="xe">Email address</label><input id="xe" type="email" autocomplete="email">
+    <label for="xp">Phone number</label><input id="xp" type="tel" inputmode="tel">
+    <label for="xm">Message</label><textarea id="xm" rows="4"></textarea>
+    <div class="err" id="xerr" role="alert"></div>
+    <button class="btn" id="send" type="button" style="width:100%">Submit</button>
+    <div class="ok" id="xok" role="status"></div>
+  </div>
+</div></section>
+<section style="padding-top:0"><div class="wrap"><div class="news rv"><div><h2>Subscribe to our newsletter</h2><p>Get 20% off your first order and hear about new bouquets first.</p></div><div class="nf"><input id="ne" type="email" placeholder="Enter your email" aria-label="Email address"><button class="btn" id="nb" type="button">Subscribe</button><div class="err" id="nm" role="status"></div></div></div></div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><h3>AANANDI Bouque &amp; Flowers</h3><p>46, Badi Gwaltoli, Near Ram Temple<br>Indore, Madhya Pradesh 452001<br>Open daily 6 am to 9:30 pm</p></div>
+  <div><h3>Contact</h3><a href="tel:+919285577170">+91 92855 77170</a><a href="mailto:kunalyadavkunalyadav38@gmail.com">kunalyadavkunalyadav38@gmail.com</a></div>
+  <div><h3>Information</h3><a href="#about">About us</a><a href="#order">Delivery &amp; payment</a><a href="#contact">Help &amp; support</a></div><div><h3>Follow us</h3><a href="https://www.instagram.com/aanandi_bouque.11" target="_blank" rel="noopener">Instagram @aanandi_bouque.11</a></div>
+</div><div class="copy">© 2026 AANANDI Bouque &amp; Flowers. All rights reserved.</div></footer>
+
+<script src="../javacss/script.js"></script>
+</body>
+</html>
